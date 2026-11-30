@@ -51,7 +51,7 @@
     "postcss": "^8.5.33",
     "svelte": "^5.57.2",
     "svelte-check": "^4.7.6",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vite": "^8.3.7",
     "wrangler": "^4.143.0"
