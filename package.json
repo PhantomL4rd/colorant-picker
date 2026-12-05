@@ -48,7 +48,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "@types/lz-string": "^1.5.0",
     "autoprefixer": "^10.6.1",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "svelte": "^5.57.2",
     "svelte-check": "^4.7.6",
     "tailwindcss": "^4.3.5",
