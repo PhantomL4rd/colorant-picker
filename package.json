@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@cloudflare/pages-plugin-vercel-og": "^0.1.2",
-    "bits-ui": "^2.19.3",
+    "bits-ui": "^2.22.0",
     "clsx": "^2.1.1",
     "colorjs.io": "^0.7.1",
     "hono": "^4.13.16",
