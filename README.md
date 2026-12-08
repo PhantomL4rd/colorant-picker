@@ -1,6 +1,6 @@
 # Colorant Picker
 
-A web app for exploring dye color combinations in Final Fantasy XIV.
+A web app for exploring dye color combinations in Final Fantasy XIV. Its Open Graph views use Hono 5 JSX.
 
 ## Features
 
