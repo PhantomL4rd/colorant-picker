@@ -1,5 +1,6 @@
 <script lang="ts">
 import {
+  FileText,
   Heart,
   Home,
   Info,
@@ -75,7 +76,7 @@ function handleBackdropClick() {
 
 <!-- Drawer -->
 <div
-  class="fixed top-0 right-0 z-50 h-full w-64 bg-card text-card-foreground shadow-xl transition-transform duration-300 ease-out"
+  class="fixed top-0 right-0 z-50 h-full w-64 overflow-y-auto bg-card text-card-foreground shadow-xl transition-transform duration-300 ease-out"
   class:translate-x-0={isOpen}
   class:translate-x-full={!isOpen}
   role="dialog"
@@ -158,6 +159,17 @@ function handleBackdropClick() {
     >
       <Home class="size-5" />
       {$t('common.externalLinks.home')}
+    </a>
+
+    <a
+      href="https://pl4rd.com/terms"
+      target="_blank"
+      rel="noopener noreferrer"
+      onclick={close}
+      class="flex items-center gap-3 rounded-md px-3 py-3 text-sm hover:bg-accent transition-colors"
+    >
+      <FileText class="size-5" />
+      {$t('common.externalLinks.terms')}
     </a>
 
     <!-- プライバシーポリシー -->
