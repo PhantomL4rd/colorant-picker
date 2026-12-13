@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.14",
-    "@cloudflare/workers-types": "^5.20261125.1",
+    "@cloudflare/workers-types": "^5.20261208.1",
     "@internationalized/date": "^3.12.4",
     "@lucide/svelte": "^1.89.0",
     "@sveltejs/adapter-auto": "^8.0.0",
