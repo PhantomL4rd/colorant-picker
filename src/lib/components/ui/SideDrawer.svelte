@@ -76,7 +76,7 @@ function handleBackdropClick() {
 
 <!-- Drawer -->
 <div
-  class="fixed top-0 right-0 z-50 h-full w-64 overflow-y-auto bg-card text-card-foreground shadow-xl transition-transform duration-300 ease-out"
+  class="fixed top-0 right-0 z-50 h-full w-64 overflow-y-auto bg-card/90 text-card-foreground shadow-xl transition-transform duration-300 ease-out"
   class:translate-x-0={isOpen}
   class:translate-x-full={!isOpen}
   role="dialog"
