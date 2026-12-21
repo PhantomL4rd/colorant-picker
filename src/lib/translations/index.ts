@@ -1,3 +1,4 @@
+import stores from '@sveltekit-i18n/extension-stores';
 /**
  * sveltekit-i18n 翻訳モジュール
  * アプリケーション全体のi18n機能を提供
@@ -90,55 +91,55 @@ const config: Config = {
     // Common: 共通UI文字列（全ルートで読み込み）
     {
       locale: 'en',
-      key: 'common',
+      namespace: 'common',
       loader: async () => (await import('./en/common.json')).default,
     },
     {
       locale: 'ja',
-      key: 'common',
+      namespace: 'common',
       loader: async () => (await import('./ja/common.json')).default,
     },
 
     // Pattern: 配色パターン名・説明・タグ（全ルートで読み込み）
     {
       locale: 'en',
-      key: 'pattern',
+      namespace: 'pattern',
       loader: async () => (await import('./en/pattern.json')).default,
     },
     {
       locale: 'ja',
-      key: 'pattern',
+      namespace: 'pattern',
       loader: async () => (await import('./ja/pattern.json')).default,
     },
 
     // Dye: 染料名・カテゴリ（全ルートで読み込み）
     {
       locale: 'en',
-      key: 'dye',
+      namespace: 'dye',
       loader: async () => (await import('./en/dye.json')).default,
     },
     {
       locale: 'ja',
-      key: 'dye',
+      namespace: 'dye',
       loader: async () => (await import('./ja/dye.json')).default,
     },
 
     // Page: ページ固有の文字列
     {
       locale: 'en',
-      key: 'page',
+      namespace: 'page',
       loader: async () => (await import('./en/page.json')).default,
     },
     {
       locale: 'ja',
-      key: 'page',
+      namespace: 'page',
       loader: async () => (await import('./ja/page.json')).default,
     },
   ],
 };
 
 // sveltekit-i18nインスタンス作成
-const { t, locale, locales, loading, loadTranslations: i18nLoadTranslations } = new i18n(config);
+const { t, locale, locales, loading, loadTranslations: i18nLoadTranslations } = stores(new i18n(config));
 
 // ストアとユーティリティをエクスポート
 export { loading, locale, locales, t };
