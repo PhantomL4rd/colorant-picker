@@ -78,3 +78,5 @@ The audit still reports deepmerge, for which no fixed release is published. The 
 - 新しい染料は `dye_xivapi_<Stain行ID>` として追加します。カテゴリはShadeから、metallicタグは英語名から生成します。入手元・Lodestoneリンク・vividタグはAPIから推測せず、必要に応じて対応表に追記してください。既存のカテゴリ・タグは維持します。
 - 季節別おすすめ・伝統色との対応など、編集方針を含む派生データの再生成は別作業です。
 - 3リポジトリの取得スクリプトとテストは同じ仕様を保ち、変更時は合わせて更新してください。
+
+sveltekit-i18n 3 では extension-stores を使い、既存の翻訳ストアとロケール切替を維持します。
